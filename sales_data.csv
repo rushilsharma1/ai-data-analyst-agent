@@ -1,0 +1,151 @@
+date,region,product_category,product_name,units_sold,unit_price,revenue,discount_pct,sales_rep,customer_segment
+2023-01-03,South,Clothing,Kurta,22,821.58,17478.29,3.3,Lakshmi Rajan,B2C
+2023-01-03,West,Clothing,Saree,17,2434.06,40054.89,3.2,Sneha Patil,B2C
+2023-01-06,South,Groceries,Rice (5kg),54,338.96,18212.32,0.5,Lakshmi Rajan,B2B
+2023-01-12,West,Furniture,Office Chair,2,6602.54,11580.86,12.3,Rohan Mehta,B2C
+2023-01-19,West,Clothing,T-Shirt,13,536.38,6554.56,6.0,Rohan Mehta,B2B
+2023-01-20,North,Clothing,Jacket,27,1953.89,48218.1,8.6,Deepak Verma,B2B
+2023-02-02,North,Electronics,Laptop,4,53439.12,175280.31,18.0,Arvind Sharma,B2B
+2023-02-03,West,Electronics,Tablet,4,23323.83,78461.36,15.9,Vivek Joshi,B2B
+2023-02-04,South,Clothing,Saree,22,2522.43,50610.04,8.8,Lakshmi Rajan,B2C
+2023-02-05,South,Clothing,Saree,23,2600.53,53113.22,11.2,Suresh Babu,B2B
+2023-02-06,North,Groceries,Biscuits Assorted,51,124.75,6285.9,1.2,Deepak Verma,B2B
+2023-02-06,West,Groceries,Tea Leaves,47,262.2,11793.49,4.3,Vivek Joshi,B2C
+2023-02-11,West,Furniture,Wardrobe,4,21628.98,85650.76,1.0,Rohan Mehta,B2C
+2023-02-13,North,Furniture,Wardrobe,4,22668.97,76530.44,15.6,Arvind Sharma,B2B
+2023-02-13,South,Furniture,Office Chair,1,6773.92,6062.66,10.5,Meena Krishnan,B2B
+2023-02-13,East,Furniture,Study Desk,1,7946.39,6913.36,13.0,Anita Das,B2B
+2023-02-14,North,Electronics,Smart TV,3,34006.96,96205.69,5.7,Arvind Sharma,B2B
+2023-02-14,North,Furniture,Study Desk,3,8178.63,22057.77,10.1,Priya Nair,B2C
+2023-02-15,North,Clothing,Jeans,25,1379.3,29482.54,14.5,Deepak Verma,B2C
+2023-02-17,South,Furniture,Wardrobe,3,22288.29,64457.73,3.6,Suresh Babu,B2C
+2023-02-17,West,Electronics,Smartwatch,6,7749.92,43663.05,6.1,Sneha Patil,B2B
+2023-02-28,South,Groceries,Biscuits Assorted,43,127.85,5387.6,2.0,Lakshmi Rajan,B2C
+2023-03-01,East,Clothing,Kurta,16,792.68,11807.76,6.9,Rajesh Mondal,B2B
+2023-03-12,East,Clothing,Jacket,34,1968.43,57489.97,14.1,Anita Das,B2B
+2023-03-13,North,Groceries,Lentils Pack,74,192.68,13958.9,2.1,Deepak Verma,B2C
+2023-03-16,North,Clothing,Saree,36,2602.33,80474.45,14.1,Deepak Verma,B2B
+2023-03-18,North,Furniture,Bed Frame,4,18392.91,66508.76,9.6,Arvind Sharma,B2B
+2023-03-22,North,Furniture,Bed Frame,4,18653.42,61705.51,17.3,Arvind Sharma,B2B
+2023-03-26,West,Furniture,Office Chair,2,6544.02,11936.29,8.8,Vivek Joshi,B2C
+2023-03-29,West,Electronics,Smart TV,8,36051.22,286967.71,0.5,Sneha Patil,B2C
+2023-03-30,South,Clothing,Jeans,13,1382.89,15874.19,11.7,Suresh Babu,B2C
+2023-03-31,North,Furniture,Sofa,2,24120.78,47710.9,1.1,Deepak Verma,B2C
+2023-04-03,South,Electronics,Smartwatch,7,8403.38,48882.46,16.9,Lakshmi Rajan,B2B
+2023-04-04,West,Electronics,Smartwatch,6,7820.59,44201.97,5.8,Sneha Patil,B2B
+2023-04-05,South,Electronics,Headphones,3,3419.26,9242.26,9.9,Meena Krishnan,B2B
+2023-04-13,East,Furniture,Wardrobe,5,21744.36,104264.21,4.1,Sanjay Ghosh,B2C
+2023-04-13,West,Groceries,Lentils Pack,44,174.68,7386.17,3.9,Vivek Joshi,B2C
+2023-04-15,West,Clothing,Formal Shirt,35,865.66,30025.42,0.9,Sneha Patil,B2C
+2023-04-19,West,Clothing,Saree,37,2389.19,83272.83,5.8,Vivek Joshi,B2C
+2023-04-21,South,Furniture,Study Desk,2,7674.27,13982.52,8.9,Lakshmi Rajan,B2C
+2023-04-25,West,Groceries,Lentils Pack,74,171.67,12398.69,2.4,Sneha Patil,B2B
+2023-04-25,South,Furniture,Bookshelf,2,4466.95,8701.62,2.6,Suresh Babu,B2C
+2023-04-27,North,Furniture,Sofa,3,24620.16,71496.94,3.2,Priya Nair,B2C
+2023-04-27,West,Furniture,Bookshelf,6,4755.01,26989.44,5.4,Rohan Mehta,B2B
+2023-04-28,North,Furniture,Bed Frame,5,17960.09,74444.57,17.1,Deepak Verma,B2B
+2023-05-06,East,Electronics,Smartphone,4,18495.98,69174.97,6.5,Sanjay Ghosh,B2C
+2023-05-06,West,Groceries,Rice (5kg),45,353.89,15383.6,3.4,Rohan Mehta,B2C
+2023-05-08,East,Clothing,Formal Shirt,20,855.7,16994.2,0.7,Anita Das,B2C
+2023-05-09,South,Furniture,Office Chair,2,6667.41,12708.08,4.7,Lakshmi Rajan,B2C
+2023-05-11,East,Furniture,Bed Frame,5,17123.75,78255.54,8.6,Rajesh Mondal,B2B
+2023-05-11,North,Groceries,Tea Leaves,26,264.31,6727.75,2.1,Arvind Sharma,B2C
+2023-05-12,East,Groceries,Cooking Oil,39,274.89,10634.94,0.8,Anita Das,B2B
+2023-05-15,North,Groceries,Spices Kit,47,316.65,14510.49,2.5,Priya Nair,B2C
+2023-05-21,West,Furniture,Sofa,2,26497.24,46211.19,12.8,Rohan Mehta,B2C
+2023-05-22,North,Groceries,Lentils Pack,34,186.86,6054.64,4.7,Deepak Verma,B2C
+2023-05-23,West,Electronics,Smartwatch,4,7842.76,27794.74,11.4,Vivek Joshi,B2B
+2023-05-26,North,Clothing,Jacket,18,2008.87,29144.69,19.4,Priya Nair,B2B
+2023-06-03,West,Electronics,Tablet,6,22434.6,122762.13,8.8,Vivek Joshi,B2C
+2023-06-04,South,Groceries,Rice (5kg),69,360.69,23742.78,4.6,Meena Krishnan,B2C
+2023-06-05,West,Electronics,Smart TV,5,35262.05,160618.64,8.9,Sneha Patil,B2C
+2023-06-07,South,Electronics,Tablet,8,23131.13,158031.88,14.6,Lakshmi Rajan,B2C
+2023-06-08,North,Electronics,Smartphone,4,19322.09,66236.12,14.3,Arvind Sharma,B2B
+2023-06-12,South,Clothing,T-Shirt,13,483.55,5255.22,16.4,Lakshmi Rajan,B2B
+2023-06-14,West,Furniture,Wardrobe,4,23603.25,83272.27,11.8,Sneha Patil,B2B
+2023-06-19,West,Groceries,Spices Kit,39,330.63,12881.68,0.1,Sneha Patil,B2C
+2023-06-20,West,Electronics,Tablet,8,23337.7,160003.27,14.3,Vivek Joshi,B2C
+2023-06-25,West,Furniture,Sofa,2,24569.88,41179.12,16.2,Rohan Mehta,B2B
+2023-06-28,West,Electronics,Tablet,5,22617.17,104830.58,7.3,Sneha Patil,B2B
+2023-07-07,North,Electronics,Smartwatch,6,8048.29,42012.07,13.0,Arvind Sharma,B2C
+2023-07-08,South,Groceries,Rice (5kg),74,357.86,25872.56,2.3,Suresh Babu,B2B
+2023-07-11,East,Electronics,Tablet,5,21904.28,94078.88,14.1,Anita Das,B2C
+2023-07-11,West,Furniture,Bed Frame,3,17397.85,46869.81,10.2,Rohan Mehta,B2C
+2023-07-11,East,Electronics,Tablet,7,22976.51,139926.95,13.0,Rajesh Mondal,B2C
+2023-07-14,East,Electronics,Smartwatch,3,8273.2,21493.77,13.4,Rajesh Mondal,B2B
+2023-07-16,North,Furniture,Bookshelf,4,4715.78,17335.21,8.1,Deepak Verma,B2C
+2023-07-16,West,Groceries,Lentils Pack,56,176.04,9651.22,2.1,Sneha Patil,B2C
+2023-07-23,South,Furniture,Wardrobe,3,22563.25,63357.61,6.4,Lakshmi Rajan,B2C
+2023-07-24,South,Groceries,Cooking Oil,54,301.7,15803.05,3.0,Lakshmi Rajan,B2C
+2023-07-29,West,Clothing,Formal Shirt,21,870.37,16230.66,11.2,Sneha Patil,B2C
+2023-07-31,East,Groceries,Spices Kit,32,310.36,9623.64,3.1,Sanjay Ghosh,B2C
+2023-08-03,North,Groceries,Spices Kit,43,317.41,13498.5,1.1,Deepak Verma,B2B
+2023-08-04,North,Clothing,Jacket,24,1940.21,45913.13,1.4,Arvind Sharma,B2C
+2023-08-08,West,Clothing,Saree,24,2436.95,47959.18,18.0,Sneha Patil,B2B
+2023-08-14,South,Groceries,Biscuits Assorted,34,120.23,3903.87,4.5,Meena Krishnan,B2B
+2023-08-15,West,Furniture,Bookshelf,4,4773.25,17336.44,9.2,Sneha Patil,B2B
+2023-08-18,South,Groceries,Spices Kit,50,333.61,16597.1,0.5,Meena Krishnan,B2B
+2023-08-21,South,Furniture,Sofa,2,24001.82,45603.46,5.0,Lakshmi Rajan,B2C
+2023-08-29,South,Groceries,Biscuits Assorted,39,118.04,4428.62,3.8,Lakshmi Rajan,B2C
+2023-08-31,North,Clothing,Saree,18,2678.11,45217.21,6.2,Priya Nair,B2C
+2023-09-03,East,Groceries,Biscuits Assorted,37,114.59,4222.87,0.4,Anita Das,B2C
+2023-09-04,North,Groceries,Biscuits Assorted,53,126.14,6531.66,2.3,Arvind Sharma,B2B
+2023-09-06,East,Groceries,Cooking Oil,54,299.81,15606.91,3.6,Rajesh Mondal,B2B
+2023-09-08,South,Electronics,Smartphone,3,18756.35,45803.01,18.6,Suresh Babu,B2B
+2023-09-09,South,Furniture,Office Chair,3,6917.98,18346.48,11.6,Lakshmi Rajan,B2B
+2023-09-10,South,Groceries,Rice (5kg),51,372.21,18527.12,2.4,Suresh Babu,B2C
+2023-09-11,East,Groceries,Lentils Pack,31,178.17,5434.9,1.6,Sanjay Ghosh,B2B
+2023-09-12,West,Groceries,Rice (5kg),52,341.76,17380.55,2.2,Vivek Joshi,B2C
+2023-09-15,South,Groceries,Cooking Oil,35,276.14,9452.27,2.2,Lakshmi Rajan,B2B
+2023-09-15,West,Electronics,Laptop,6,58205.17,286718.67,17.9,Vivek Joshi,B2B
+2023-09-16,East,Electronics,Smartphone,7,18584.23,123455.04,5.1,Anita Das,B2B
+2023-09-16,East,Furniture,Bed Frame,2,18885.12,32860.11,13.0,Sanjay Ghosh,B2C
+2023-09-17,East,Clothing,Formal Shirt,37,960.87,31570.34,11.2,Rajesh Mondal,B2C
+2023-09-22,West,Clothing,Jeans,44,1284.16,47349.55,16.2,Rohan Mehta,B2B
+2023-09-23,South,Furniture,Office Chair,4,6510.53,25963.99,0.3,Meena Krishnan,B2C
+2023-09-24,South,Clothing,Saree,42,2498.32,88875.24,15.3,Meena Krishnan,B2B
+2023-09-25,North,Furniture,Sofa,5,23813.3,114780.11,3.6,Arvind Sharma,B2C
+2023-09-25,South,Clothing,Jeans,22,1358.78,25498.87,14.7,Meena Krishnan,B2C
+2023-09-26,South,Groceries,Cooking Oil,47,275.93,12748.24,1.7,Lakshmi Rajan,B2C
+2023-10-01,East,Clothing,Jeans,39,1325.28,43984.72,14.9,Anita Das,B2B
+2023-10-02,East,Groceries,Spices Kit,24,344.1,7911.55,4.2,Rajesh Mondal,B2C
+2023-10-03,North,Clothing,Jeans,20,1361.45,24751.16,9.1,Deepak Verma,B2B
+2023-10-09,South,Electronics,Smartwatch,5,8272.19,41154.15,0.5,Suresh Babu,B2C
+2023-10-13,East,Clothing,Jeans,17,1320.09,18424.5,17.9,Anita Das,B2B
+2023-10-19,East,Groceries,Tea Leaves,34,264.6,8807.48,2.1,Sanjay Ghosh,B2B
+2023-10-19,North,Furniture,Bed Frame,5,17194.14,79264.99,7.8,Priya Nair,B2C
+2023-10-20,South,Groceries,Biscuits Assorted,38,128.17,4797.4,1.5,Lakshmi Rajan,B2C
+2023-10-20,North,Furniture,Office Chair,5,6327.45,27271.31,13.8,Priya Nair,B2C
+2023-10-20,West,Groceries,Tea Leaves,65,255.52,16243.41,2.2,Vivek Joshi,B2B
+2023-10-21,East,Groceries,Biscuits Assorted,30,120.9,3481.92,4.0,Sanjay Ghosh,B2C
+2023-10-21,East,Groceries,Tea Leaves,41,254.74,10392.12,0.5,Sanjay Ghosh,B2C
+2023-10-28,West,Clothing,Saree,22,2671.67,53134.17,9.6,Sneha Patil,B2C
+2023-10-31,North,Electronics,Smartwatch,4,8105.43,30184.62,6.9,Priya Nair,B2B
+2023-11-02,South,Clothing,Kurta,18,857.64,14387.77,6.8,Suresh Babu,B2B
+2023-11-03,West,Furniture,Wardrobe,2,22067.73,39898.46,9.6,Sneha Patil,B2B
+2023-11-04,North,Furniture,Study Desk,4,7832.14,26973.89,13.9,Arvind Sharma,B2B
+2023-11-04,West,Groceries,Rice (5kg),49,373.42,18242.69,0.3,Sneha Patil,B2B
+2023-11-05,West,Electronics,Laptop,9,55841.38,411606.81,18.1,Sneha Patil,B2B
+2023-11-06,West,Electronics,Smart TV,13,34986.37,388418.68,14.6,Rohan Mehta,B2C
+2023-11-07,East,Groceries,Tea Leaves,29,242.4,6741.39,4.1,Rajesh Mondal,B2B
+2023-11-08,East,Electronics,Laptop,6,58445.36,317358.3,9.5,Rajesh Mondal,B2C
+2023-11-09,South,Groceries,Tea Leaves,61,260.43,15822.69,0.4,Lakshmi Rajan,B2B
+2023-11-10,West,Furniture,Office Chair,4,6182.87,23222.86,6.1,Rohan Mehta,B2B
+2023-11-10,South,Clothing,Jeans,23,1238.17,25857.94,9.2,Meena Krishnan,B2C
+2023-11-17,East,Groceries,Tea Leaves,72,263.99,18208.97,4.2,Sanjay Ghosh,B2C
+2023-11-19,East,Furniture,Study Desk,2,8296.52,15614.05,5.9,Sanjay Ghosh,B2C
+2023-11-21,East,Groceries,Tea Leaves,38,252.17,9419.56,1.7,Sanjay Ghosh,B2B
+2023-11-21,North,Electronics,Smart TV,12,36563.37,400588.28,8.7,Arvind Sharma,B2B
+2023-11-22,West,Furniture,Office Chair,5,6361.34,30184.56,5.1,Sneha Patil,B2B
+2023-11-24,North,Furniture,Wardrobe,3,21872.9,57875.69,11.8,Deepak Verma,B2B
+2023-11-25,North,Groceries,Lentils Pack,46,189.15,8605.19,1.1,Arvind Sharma,B2C
+2023-11-28,South,Groceries,Rice (5kg),61,375.34,22185.97,3.1,Suresh Babu,B2B
+2023-11-28,South,Furniture,Study Desk,2,8418.87,13823.78,17.9,Meena Krishnan,B2B
+2023-11-30,East,Furniture,Wardrobe,3,23325.32,64657.79,7.6,Sanjay Ghosh,B2C
+2023-12-03,South,Electronics,Laptop,14,57309.5,718088.04,10.5,Suresh Babu,B2B
+2023-12-04,South,Furniture,Office Chair,4,6663.99,25083.26,5.9,Lakshmi Rajan,B2C
+2023-12-05,North,Furniture,Bookshelf,2,4712.28,7841.23,16.8,Priya Nair,B2B
+2023-12-09,South,Electronics,Smartwatch,10,7910.38,73329.22,7.3,Meena Krishnan,B2B
+2023-12-10,North,Furniture,Wardrobe,4,21196.26,83343.69,1.7,Arvind Sharma,B2C
+2023-12-18,South,Furniture,Bookshelf,3,4628.83,11761.86,15.3,Suresh Babu,B2B
+2023-12-29,West,Electronics,Headphones,11,3356.13,31379.82,15.0,Vivek Joshi,B2C

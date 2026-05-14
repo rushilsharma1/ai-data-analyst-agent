@@ -1,0 +1,121 @@
+student_id,name,age,gender,department,semester,gpa,attendance_pct,assignments_submitted,projects_completed,internship,placement_status
+STU2388,Neha Pandey,23,Female,ECE,7,7.31,90.8,7,2,Yes,Placed
+STU6060,Priya Kumar,21,Female,CS,4,8.67,96.5,10,3,No,In Progress
+STU3147,Gaurav Reddy,19,Male,ME,3,6.98,85.3,8,2,No,In Progress
+STU8355,Lakshmi Das,21,Female,CS,4,7.87,93.3,8,2,Yes,In Progress
+STU3267,Rishabh Pandey,20,Male,CE,1,7.58,90.7,10,2,No,In Progress
+STU4637,Ananya Kapoor,21,Female,CE,6,7.69,92.4,10,2,Yes,In Progress
+STU3254,Sakshi Patel,24,Female,CS,8,7.87,94.2,9,2,Yes,In Progress
+STU5720,Pooja Kulkarni,19,Female,CS,2,7.9,86.2,7,2,No,In Progress
+STU5772,Tarun Patel,21,Male,ECE,6,6.36,88.7,10,2,No,In Progress
+STU8702,Kartik Banerjee,22,Male,CS,7,7.32,81.9,6,3,No,Placed
+STU6546,Manish Mishra,21,Male,CE,3,8.16,88.5,10,2,Yes,In Progress
+STU1686,Rishabh Gupta,22,Male,ECE,5,7.07,90.7,8,4,Yes,In Progress
+STU7029,Kavya Iyer,23,Female,ECE,7,7.24,93.1,8,3,Yes,Placed
+STU3956,Ananya Pillai,21,Female,ECE,6,6.52,89.6,10,2,Yes,In Progress
+STU5498,Lakshmi Pillai,18,Female,ME,1,7.3,92.2,10,3,No,In Progress
+STU2101,Sneha Patel,22,Female,CS,6,8.15,88.2,8,3,Yes,In Progress
+STU5566,Simran Reddy,19,Female,CS,2,7.74,94.3,10,2,No,In Progress
+STU9047,Pallavi Kapoor,19,Female,CS,3,7.22,91.6,7,2,Yes,In Progress
+STU5757,Rajesh Mishra,21,Male,MBA,3,7.93,96.7,10,3,Yes,In Progress
+STU7044,Priya Kumar,21,Female,ECE,3,6.71,90.7,10,1,Yes,In Progress
+STU9476,Yash Malhotra,19,Male,ECE,3,7.79,97.7,10,2,No,In Progress
+STU5653,Komal Chatterjee,20,Female,CE,5,6.77,97.0,9,1,No,In Progress
+STU6531,Suresh Mukherjee,18,Male,CE,1,7.1,78.8,10,3,Yes,In Progress
+STU8912,Geeta Das,22,Female,CS,7,7.29,95.9,10,1,No,Placed
+STU7070,Simran Patel,20,Female,ECE,2,8.72,89.7,10,4,Yes,In Progress
+STU6123,Akash Reddy,20,Male,CS,3,7.47,98.3,10,3,Yes,In Progress
+STU8710,Tanvi Pandey,18,Female,CS,1,7.12,85.9,10,3,Yes,In Progress
+STU9261,Ananya Rao,22,Female,ECE,5,8.18,86.6,8,1,Yes,In Progress
+STU3245,Arjun Verma,24,Male,ME,8,6.89,90.5,8,4,No,Placed
+STU9351,Komal Chaudhary,21,Female,ECE,5,6.46,91.1,8,3,No,In Progress
+STU5350,Shubham Bhat,22,Male,MBA,4,7.35,83.8,7,3,Yes,In Progress
+STU8225,Rohit Sharma,20,Male,ECE,3,7.95,87.3,7,1,Yes,In Progress
+STU8837,Rajesh Reddy,21,Male,ECE,6,7.96,90.0,7,3,Yes,In Progress
+STU5571,Riya Singh,21,Female,ME,4,6.39,90.2,9,4,No,In Progress
+STU9899,Pooja Tiwari,22,Female,ECE,7,7.45,97.3,8,2,Yes,Placed
+STU5442,Akash Mishra,20,Male,MBA,5,7.86,91.7,9,2,Yes,In Progress
+STU2647,Pallavi Bhat,19,Female,ME,3,7.9,98.3,8,3,No,In Progress
+STU1969,Swati Das,21,Female,MBA,2,7.69,87.4,8,4,Yes,In Progress
+STU9116,Akash Rao,20,Male,CS,5,7.28,90.6,10,2,Yes,In Progress
+STU8668,Dev Saxena,20,Male,CS,2,7.63,92.2,7,3,No,In Progress
+STU7643,Shubham Banerjee,21,Male,CE,6,7.26,92.2,10,3,Yes,In Progress
+STU4871,Geeta Kumar,20,Female,CS,2,7.48,89.4,8,1,No,In Progress
+STU4618,Ankita Pandey,20,Female,CS,3,6.86,85.2,8,2,No,In Progress
+STU2341,Siddharth Singh,21,Male,ECE,6,8.16,96.9,10,2,No,In Progress
+STU9361,Ananya Chatterjee,19,Female,ECE,1,6.98,85.7,7,0,Yes,In Progress
+STU2196,Vivek Gupta,23,Male,CS,6,7.72,86.9,5,3,Yes,In Progress
+STU7184,Isha Banerjee,21,Female,ECE,3,7.65,77.8,8,3,Yes,In Progress
+STU5055,Mansi Singh,20,Female,ECE,3,8.35,84.6,7,2,Yes,In Progress
+STU1797,Yash Pandey,19,Male,CS,1,8.72,85.2,10,2,No,In Progress
+STU6253,Preeti Pandey,21,Female,CS,3,6.96,94.5,8,1,No,In Progress
+STU7244,Sneha Kumar,23,Female,CE,6,6.17,92.4,10,2,No,In Progress
+STU7761,Vaishnavi Verma,20,Female,MBA,3,7.47,85.7,8,3,Yes,In Progress
+STU1647,Simran Mukherjee,22,Female,CE,4,6.59,93.1,10,0,No,In Progress
+STU8846,Vivek Kulkarni,21,Male,MBA,4,6.92,90.7,9,2,No,In Progress
+STU8692,Isha Iyer,21,Female,CE,6,7.5,88.9,10,4,Yes,In Progress
+STU4214,Meera Patel,23,Female,ECE,7,7.35,91.6,10,4,Yes,Placed
+STU6770,Vivek Desai,22,Male,CS,8,8.88,93.2,10,4,Yes,Not Placed
+STU4791,Neha Chaudhary,19,Female,CS,3,9.07,96.9,8,3,Yes,In Progress
+STU9673,Priya Sharma,20,Female,ME,5,7.79,92.2,10,2,Yes,In Progress
+STU5379,Mansi Kumar,20,Female,CE,2,8.94,92.3,10,3,Yes,In Progress
+STU8798,Simran Rao,20,Female,CS,1,6.53,89.0,8,1,No,In Progress
+STU8790,Nikhil Gupta,21,Male,CS,2,8.25,94.3,9,4,No,In Progress
+STU5903,Vaishnavi Nair,22,Female,CS,4,8.37,93.8,10,3,Yes,In Progress
+STU1485,Kritika Reddy,23,Female,ME,8,6.67,90.8,8,3,Yes,Placed
+STU3526,Rahul Joshi,21,Male,ECE,3,6.6,96.8,10,1,Yes,In Progress
+STU9395,Isha Mishra,18,Female,ECE,1,6.92,88.1,10,2,Yes,In Progress
+STU3778,Varun Saxena,19,Male,ME,3,7.22,95.2,10,3,Yes,In Progress
+STU9123,Vivek Ghosh,21,Male,ME,4,6.7,83.8,10,3,No,In Progress
+STU4290,Sanjay Reddy,20,Male,ECE,3,6.61,91.5,10,2,Yes,In Progress
+STU3947,Varun Mishra,20,Male,ME,1,6.81,91.8,7,3,No,In Progress
+STU5961,Neha Ghosh,21,Female,CS,3,7.04,91.3,8,4,No,In Progress
+STU6890,Sonal Verma,19,Female,ME,2,8.95,94.9,10,3,Yes,In Progress
+STU2735,Sakshi Pillai,20,Female,CS,5,7.08,89.8,9,3,No,In Progress
+STU8909,Manish Sharma,21,Male,CS,7,7.38,94.0,10,2,Yes,Placed
+STU5919,Swati Nair,19,Female,CS,2,8.14,91.5,9,1,Yes,In Progress
+STU7636,Isha Singh,21,Female,ME,3,6.48,87.9,9,0,Yes,In Progress
+STU2025,Kritika Sinha,20,Female,ME,3,6.41,93.5,9,3,No,In Progress
+STU8501,Manish Kumar,22,Male,ME,5,7.71,94.4,10,1,Yes,In Progress
+STU7931,Varun Rao,21,Male,CS,3,6.88,93.6,7,4,No,In Progress
+STU9281,Akash Rao,23,Male,ME,7,6.23,91.9,8,2,Yes,Placed
+STU8492,Divya Kulkarni,24,Female,ME,8,8.03,94.5,9,3,No,Placed
+STU5877,Pranav Iyer,19,Male,CE,1,8.25,96.4,10,2,No,In Progress
+STU8015,Deepika Sinha,19,Female,CS,3,7.43,92.7,9,4,Yes,In Progress
+STU2560,Deepika Saxena,21,Female,CS,7,8.18,91.8,7,3,Yes,Placed
+STU7146,Geeta Pillai,20,Female,ECE,2,7.54,99.7,7,2,No,In Progress
+STU9756,Deepika Nair,21,Female,ECE,7,8.28,94.2,10,3,No,Not Placed
+STU8529,Vikram Ghosh,20,Male,CS,3,8.75,91.9,8,2,No,In Progress
+STU6905,Ananya Ghosh,23,Female,CS,6,7.02,86.3,7,0,Yes,In Progress
+STU9510,Varun Singh,18,Male,ME,1,6.64,97.2,10,1,Yes,In Progress
+STU3181,Neha Rao,19,Female,ME,3,6.97,88.7,7,1,Yes,In Progress
+STU2420,Deepika Gupta,19,Female,MBA,3,8.31,96.7,10,3,No,In Progress
+STU5942,Dev Banerjee,22,Male,CS,4,7.5,83.8,10,2,No,In Progress
+STU1197,Amit Chatterjee,21,Male,MBA,6,7.81,91.5,10,4,Yes,In Progress
+STU4534,Aarav Joshi,19,Male,CS,1,7.61,91.1,9,2,No,In Progress
+STU2294,Ananya Das,20,Female,ECE,4,7.23,89.0,8,3,No,In Progress
+STU2412,Arjun Singh,20,Male,MBA,2,7.47,89.1,9,1,Yes,In Progress
+STU9474,Ankita Saxena,20,Female,CE,5,7.9,79.9,10,2,Yes,In Progress
+STU2262,Aditya Sinha,21,Male,ECE,6,8.07,93.1,10,3,Yes,In Progress
+STU1201,Arjun Banerjee,23,Male,CS,8,7.59,89.2,7,2,Yes,Not Placed
+STU7108,Mansi Nair,18,Female,CS,1,8.73,97.4,7,3,Yes,In Progress
+STU1130,Rajesh Malhotra,22,Male,ECE,5,9.6,96.2,9,3,No,In Progress
+STU7718,Kiran Sharma,23,Male,CS,6,7.66,91.7,8,2,Yes,In Progress
+STU5584,Sneha Patel,22,Female,CS,4,7.06,91.1,8,3,Yes,In Progress
+STU3141,Pranav Mukherjee,21,Male,CS,5,8.09,94.4,9,3,Yes,In Progress
+STU8635,Suresh Malhotra,21,Male,ECE,2,7.53,90.8,9,3,Yes,In Progress
+STU6370,Rohit Chaudhary,21,Male,CS,4,8.43,93.4,10,4,Yes,In Progress
+STU2669,Vikram Malhotra,19,Male,CE,3,6.46,77.2,7,3,Yes,In Progress
+STU8265,Rohit Chatterjee,20,Male,CE,2,6.57,96.7,10,2,No,In Progress
+STU4517,Divya Kumar,21,Female,MBA,5,6.98,88.6,7,4,Yes,In Progress
+STU3248,Aditya Rao,22,Male,ECE,4,7.05,76.4,6,3,Yes,In Progress
+STU6224,Divya Sharma,19,Female,ME,1,8.59,84.1,8,1,No,In Progress
+STU1916,Sonal Chaudhary,22,Female,CE,4,7.63,95.5,9,3,No,In Progress
+STU1462,Vaishnavi Tiwari,23,Female,ME,6,7.84,95.9,8,2,Yes,In Progress
+STU4584,Arjun Singh,22,Male,CS,8,7.94,95.0,9,1,Yes,Placed
+STU6978,Dev Saxena,23,Male,MBA,6,8.58,93.9,9,4,Yes,In Progress
+STU6846,Tarun Mishra,20,Male,CS,3,9.21,95.8,8,2,No,In Progress
+STU6213,Suresh Pandey,22,Male,MBA,4,7.78,96.6,10,1,No,In Progress
+STU6500,Akash Sinha,20,Male,ECE,5,8.04,93.1,9,3,No,In Progress
+STU7204,Tanvi Chatterjee,21,Female,ECE,7,7.53,92.8,10,3,Yes,Placed
+STU6600,Pooja Nair,21,Female,CS,7,7.55,91.5,9,4,Yes,In Progress
